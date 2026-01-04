@@ -1,0 +1,22 @@
+/* task 1 */
+.first-p{
+    border: 5px solid black;
+    border-top: none;
+    border-radius: 10px;
+    background-color: bisque;
+   
+}
+.second-p{
+    border: 5px solid black;
+    border-top: none;
+    border-radius: 10px;
+    background-color: cadetblue;
+    color:firebrick;
+}
+.third-p{
+    border: 5px solid hotpink;
+    border-radius: 10px;
+    border-top: 10px;
+    border-top: none;
+    background-color: beige;
+}
